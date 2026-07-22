@@ -1,1 +1,0 @@
-# NOVA_Writing_Paper_
